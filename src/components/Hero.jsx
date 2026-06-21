@@ -76,8 +76,8 @@ export default function Hero() {
             {/* Floating Image 2 (Matcha/Drinks close-up) */}
             <div className="image-wrapper float-image-2">
               <img 
-                src="/assets/matcha_drinks.jpg" 
-                alt="Matcha artisanal" 
+                src="/assets/bulle_3.jpg" 
+                alt="Boissons de spécialité" 
                 className="hero-img-float"
               />
             </div>

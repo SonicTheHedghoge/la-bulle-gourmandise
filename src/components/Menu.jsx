@@ -10,7 +10,7 @@ const MENU_ITEMS = [
     description: 'Moelleux brioché à la cannelle de Ceylan, surmonté d\'un glaçage onctueux au cream cheese.',
     price: '7.5 DT',
     featured: true,
-    image: '/assets/cinnamon_roll.jpg',
+    image: '/assets/bulle_2.jpg',
   },
   {
     id: 2,
@@ -79,7 +79,7 @@ const MENU_ITEMS = [
     description: 'Matcha de cérémonie bio d\'Uji, coulis de myrtilles sauvages cuisiné maison et lait crémeux frappé.',
     price: '9.5 DT',
     featured: true,
-    image: '/assets/matcha_drinks.jpg',
+    image: '/assets/bulle_3.jpg',
   },
   {
     id: 10,

@@ -10,8 +10,8 @@ export default function Story() {
         <div className="story-visual animate-scroll">
           <div className="story-image-frame">
             <img 
-              src="/assets/cinnamon_roll.jpg" 
-              alt="Cinnamon roll fraîchement cuit" 
+              src="/assets/bulle_1.jpg" 
+              alt="Créations de La Bulle Gourmandise" 
               className="story-main-img"
             />
             <div className="story-image-badge">
